@@ -1,0 +1,23 @@
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Node.js / Bun
+node_modules/
+.bun/
+.cache/
+coverage/
+dist/
+
+# Environment files
+.env
+.env.*
+
+# Misc
+*.tmp
+*.swp
