@@ -8,8 +8,9 @@ This directory stores technical papers and related reading notes for this worksp
 
 - Use the paper's original title when referencing it in `README.md` or note files.
 - In `README.md`, list each paper as a Markdown bullet using the original title as the link text.
+- In `README.md`, sort papers by publication time in descending chronological order.
 - Prefer the paper's official online page, DOI page, or arXiv page as the link target in `README.md`.
-- When helpful, include the publication year, venue, or source filename after the title.
+- When helpful, include citation-style metadata after the title, such as publication type, venue, year, or source filename.
 
 ## File Conventions
 
