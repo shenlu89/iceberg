@@ -8,8 +8,10 @@ Each file should focus on one problem and serve as a concise study note that is 
 
 ## File Naming Rules
 
-- Use the LeetCode problem number as the filename.
-- Example: `706.md`
+- Use `{problem number}-{problem title}.md` as the filename.
+- Convert spaces in the title to hyphens.
+- Keep the title in the same wording as the LeetCode problem title.
+- Example: `706-Design-HashMap.md`
 
 ## Writing Language Rules
 
