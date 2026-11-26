@@ -10,15 +10,16 @@ The goal is to keep each problem note short, review-friendly, and easy to revisi
 
 ## Current Files
 
-- `typescript/21.md`
-- `typescript/706.md`
+- `typescript/21-Merge-Two-Sorted-Lists.md`
+- `typescript/23-Merge-k-Sorted-Lists.md`
+- `typescript/706-Design-HashMap.md`
 
 ## Conventions
 
 - Write all notes in English.
 - Keep explanations clear, concise, and structured.
 - Prefer one problem per file.
-- Use the LeetCode problem number as the filename.
+- Use `{problem number}-{problem title}.md` as the filename.
 - Keep solutions close to LeetCode submission style.
 
 ## Problem Note Style
