@@ -98,8 +98,118 @@ function mergeKLists(lists: Array<ListNode | null>): ListNode | null {
 }
 ```
 
+## Alternative Solution: Min-Heap
+
+Another standard solution uses a min-heap that holds the current head of each list.
+
+The key idea is:
+
+- push the head of every non-empty list into a min-heap keyed by `val`
+- repeatedly pop the smallest node, append it to the result, then push its `next` node
+- the heap always contains at most one node per list, so its size is at most `k`
+
+This is a good alternative because it naturally extends to streaming inputs, but it needs `O(k)` extra space and a heap implementation.
+
+## Algorithm
+
+1. Push every non-null head from `lists` into the min-heap.
+2. Create a dummy node and let `tail` point to it.
+3. While the heap is not empty:
+   - pop the smallest node
+   - attach it to `tail.next` and move `tail` forward
+   - if the popped node has a `next`, push `next` into the heap
+4. Return `dummy.next`.
+
+## Complexity
+
+- Time: `O(N log k)`
+- Space: `O(k)`
+
+Each node is pushed and popped once, and each heap operation costs `O(log k)`, so the total is `O(N log k)`.
+The heap stores at most one node per list, so the extra space is `O(k)`.
+
+## TypeScript
+
+```typescript
+class MinHeap {
+  #data: ListNode[] = [];
+
+  get size(): number {
+    return this.#data.length;
+  }
+
+  push(node: ListNode): void {
+    this.#data.push(node);
+    let i = this.#data.length - 1;
+
+    while (i > 0) {
+      const parent = (i - 1) >> 1;
+      if (this.#data[parent].val <= this.#data[i].val) break;
+      this.#swap(i, parent);
+      i = parent;
+    }
+  }
+
+  pop(): ListNode | null {
+    if (this.#data.length === 0) return null;
+
+    const top = this.#data[0];
+    const last = this.#data.pop()!;
+
+    if (this.#data.length > 0) {
+      this.#data[0] = last;
+      let i = 0;
+
+      while (true) {
+        const left = i * 2 + 1;
+        const right = left + 1;
+        let smallest = i;
+
+        if (left < this.#data.length && this.#data[left].val < this.#data[smallest].val) {
+          smallest = left;
+        }
+        if (right < this.#data.length && this.#data[right].val < this.#data[smallest].val) {
+          smallest = right;
+        }
+        if (smallest === i) break;
+
+        this.#swap(i, smallest);
+        i = smallest;
+      }
+    }
+
+    return top;
+  }
+
+  #swap(i: number, j: number): void {
+    [this.#data[i], this.#data[j]] = [this.#data[j], this.#data[i]];
+  }
+}
+
+function mergeKLists(lists: Array<ListNode | null>): ListNode | null {
+  const heap = new MinHeap();
+
+  for (const node of lists) {
+    if (node !== null) heap.push(node);
+  }
+
+  const dummy = new ListNode(0);
+  let tail = dummy;
+
+  while (heap.size > 0) {
+    const node = heap.pop()!;
+    tail.next = node;
+    tail = node;
+
+    if (node.next !== null) heap.push(node.next);
+  }
+
+  return dummy.next;
+}
+```
+
 ## Key Points
 
-- A min-heap solution is also valid and reaches the same `O(N log k)` time, but it needs `O(k)` extra space and more code, so divide and conquer is usually preferred in interviews.
+- Both solutions reach `O(N log k)` time; divide and conquer uses `O(log k)` space without a heap, while the min-heap uses `O(k)` space and more code, so divide and conquer is usually preferred in interviews.
 - Merging all lists one by one into a running result takes `O(N * k)` time, which is too slow for large `k`.
 - Always guard the empty-array case, otherwise `divide(-1)` indexing breaks.
