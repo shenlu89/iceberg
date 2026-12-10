@@ -1,5 +1,6 @@
 # Papers
 
+- [Agentic Authoring of Interactive Multiview Visualizations in Genomics](https://arxiv.org/abs/2606.00370): arXiv preprint, 2026.
 - [U-Chrom: a unified framework for single-cell and spatial 3D genome data](https://doi.org/10.64898/2026.10.18.759996): bioRxiv preprint, 2026.
 - [Uchimata: a toolkit for visualization of 3D genome structures on the web and in computational notebooks](https://doi.org/10.1093/bioinformatics/btag035): Bioinformatics, 2026.
 - [Design Space and Declarative Grammar for 3D Genomic Data Visualization](https://doi.org/10.1109/TVCG.2025.3634654) [J/OL]. IEEE Transactions on Visualization and Computer Graphics, 2026.
