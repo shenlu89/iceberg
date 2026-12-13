@@ -4,12 +4,16 @@ A personal technical notes workspace for code reading, algorithm practice, paper
 
 ## Structure
 
-- `analysis/`: notes for source code or implementation analysis
+- `bioinformatics/`: notes on bioinformatics data and formats
 - `books/`: reading notes for technical books
-- `javascript/`: JavaScript-related notes and experiments
-- `leetcode/`: algorithm practice notes and solutions
+- `dsa/`: data structures and algorithms notes
+  - `concepts/`: core concepts such as complexity
+  - `data-structure/`: notes on individual data structures
+  - `leetcode/`: algorithm practice notes and solutions
 - `papers/`: technical papers and reading notes
-- `visualization/`: visualization-related notes and examples
+- `web/`: web-related notes
+  - `dom/`: DOM notes such as Shadow DOM
+  - `javascript/`: JavaScript notes and experiments
 
 ## Conventions
 
