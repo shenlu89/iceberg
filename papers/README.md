@@ -9,3 +9,4 @@
 - [Multi-View Design Patterns and Responsive Visualization for Genomics Data](https://doi.org/10.1109/TVCG.2022.3209398) [J/OL]. IEEE Transactions on Visualization and Computer Graphics, 2023. Source file: `nihms-1846028.pdf`
 - [Nucleome Browser: an integrative and multimodal data navigation platform for 4D Nucleome](https://doi.org/10.1038/s41592-022-01559-3): Nature Methods, 2022.
 - [Grammar-Based Interactive Genome Visualization](https://helda.helsinki.fi/items/3b7a1c24-a86d-4591-862c-e11be806723b): Master's thesis, University of Helsinki, 2020. Source file: `Lavikka_Kari_tutkielma_2020.pdf`
+- [P6: A Declarative Language for Integrating Machine Learning in Visual Analytics](https://arxiv.org/abs/2009.01399): arXiv preprint (IEEE VIS 2020), 2020.
