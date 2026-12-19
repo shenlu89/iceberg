@@ -1,4 +1,4 @@
-# CodeNotes
+# Iceberg
 
 A personal technical notes workspace for code reading, algorithm practice, paper reading, and general learning.
 
